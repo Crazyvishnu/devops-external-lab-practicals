@@ -488,6 +488,9 @@ docker push USERNAME/registration:v1
 
 *Replace USERNAME with your Docker Hub username.*
 
+Standalone files in this repo: `practical-13-registration-form/deployment.yaml` and
+`practical-13-registration-form/service.yaml` (same content as below, split into two files).
+
 **deployment.yaml:**
 
 ```yaml
@@ -578,6 +581,9 @@ docker login
 docker build -t USERNAME/login:v1 .
 docker push USERNAME/login:v1
 ```
+
+Standalone files in this repo: `practical-14-login-form/deployment.yaml` and
+`practical-14-login-form/service.yaml` (same content as below, split into two files).
 
 **deployment.yaml:**
 
